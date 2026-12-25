@@ -1,12 +1,9 @@
 <div align="center">
 
-```
-██╗   ██╗ █████╗ ██╗██████╗  █████╗  ██████╗
-██║   ██║██╔══██╗██║██╔══██╗██╔══██╗██╔════╝
-██║   ██║███████║██║██████╔╝███████║██║  ███╗
-╚██╗ ██╔╝██╔══██║██║██╔══██╗██╔══██║██║   ██║
- ╚████╔╝ ██║  ██║██║██║  ██║██║  ██║╚██████╔╝
-  ╚═══╝  ╚═╝  ╚═╝╚═╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝
+```text
+█ █  ▄█▄  █  ██▄  ▄█▄  ▄██
+█ █  █▄█  █  █▄▀  █▄█  █ ▄
+ ▀   █ █  █  █ █  █ █  ▀██
 ```
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&pause=800&color=E74C3C&center=true&vCenter=true&width=700&lines=Software+Development+Engineer;Java+%7C+Spring+Boot+%7C+Microservices;TypeScript+%7C+Next.js+%7C+React;PostgreSQL+%7C+Supabase+%7C+Redis;System+Design+%7C+Cloud+%7C+DevOps;Building+Production+Software" alt="Typing SVG" />
@@ -22,20 +19,16 @@
 
 ---
 
-```
-// SYSTEM STATUS ───────────────────────────────────────────────────────
+### `// SYSTEM STATUS`
 
-[ NAME      ]  Vairag Akbari
-[ ROLE      ]  Software Development Engineer
-[ EDUCATION ]  B.Tech CSE · VIT Bhopal · CGPA 8.43/10 · 2022–2026
-[ LOCATION  ]  Bangalore, India
-[ LANGUAGES ]  Java · TypeScript · JavaScript · SQL
-[ FOCUS     ]  Backend Engineering · Full-Stack Development
-[ INTERESTS ]  Distributed Systems · System Design · AI Integration
-[ DSA       ]  560 LeetCode Problems Solved
+**Vairag Akbari** · Software Development Engineer<br/>
+Bangalore, India
 
-// ─────────────────────────────────────────────────────────────────────
-```
+- **Education** — B.Tech CSE, VIT Bhopal (2022–2026) · CGPA 8.43/10
+- **Languages** — Java, TypeScript, JavaScript, SQL
+- **Focus** — Backend engineering and full-stack development
+- **Interests** — Distributed systems, system design and AI integration
+- **DSA** — [560 LeetCode problems solved](https://leetcode.com/u/Vairag0310/)
 
 ---
 
@@ -43,43 +36,31 @@
 
 I build backend services, full-stack applications and database-driven systems. My work spans API design, authentication, inventory management, order fulfilment, third-party integrations and deployment.
 
-```
-                    ┌──────────────────────────────┐
-                    │       CLIENT LAYER           │
-                    │ React · Next.js · TypeScript │
-                    └──────────────┬───────────────┘
-                                   │
-                              HTTPS / WSS
-                                   │
-                    ┌──────────────▼───────────────┐
-                    │        API LAYER             │
-                    │   Nginx · Spring Boot        │
-                    │   Next.js Server Actions     │
-                    └──────────────┬───────────────┘
-                                   │
-                         JWT · OAuth 2.0 · RBAC
-                                   │
-        ┌──────────────────────────┼──────────────────────────┐
-        │                          │                          │
-┌───────▼────────┐       ┌─────────▼────────┐       ┌─────────▼────────┐
-│ AUTHENTICATION │       │ BUSINESS LOGIC   │       │  INTEGRATIONS    │
-│ Spring Security│       │ Orders · Stock   │       │ Shopify · AI APIs│
-│ JWT · OAuth    │       │ Invoices · QC    │       │ Payments · APIs  │
-└───────┬────────┘       └─────────┬────────┘       └─────────┬────────┘
-        │                          │                          │
-        └──────────────────────────┼──────────────────────────┘
-                                   │
-                    ┌──────────────▼───────────────┐
-                    │       DATABASE LAYER         │
-                    │ PostgreSQL · MySQL · MongoDB │
-                    │      Supabase · Redis        │
-                    └──────────────┬───────────────┘
-                                   │
-                    ┌──────────────▼───────────────┐
-                    │    INFRASTRUCTURE & CI/CD    │
-                    │ Docker · AWS EC2 · Vercel    │
-                    │ GitHub Actions · Nginx       │
-                    └──────────────────────────────┘
+```text
+       Client
+  React · Next.js
+      TypeScript
+          ↓ HTTPS / WSS
+       API layer
+  Nginx · Spring Boot
+ Next.js Server Actions
+          ↓
+   JWT · OAuth 2.0
+ Spring Security · RBAC
+          ↓
+   Application logic
+ Orders · Stock · QC
+ Invoices · Payments
+   Shopify · AI APIs
+          ↓
+      Data layer
+   PostgreSQL · MySQL
+    MongoDB · Redis
+       Supabase
+          ↓
+   Deployment & CI/CD
+ Docker · EC2 · Vercel
+ GitHub Actions · Nginx
 ```
 
 ---
@@ -182,37 +163,26 @@ I build backend services, full-stack applications and database-driven systems. M
 ### `[ ENGINEERING WORKFLOW ]`
 
 ```text
-Feature Requirements
-        │
-        ▼
-Database Schema & API Design
-        │
-        ▼
-Implementation ──────► Frontend + Backend + SQL
-        │
-        ▼
-Testing ─────────────► Vitest + PGlite + SQL Tests
-        │
-        ▼
-GitHub Pull Request
-        │
-        ▼
-Preview Deployment ──► Vercel
-        │
-        ▼
-QA & Validation
-        │
-        ▼
-Production Deployment
+ Feature requirements
+          ↓
+ Database & API design
+          ↓
+ Frontend · Backend · SQL
+          ↓
+ Vitest · PGlite · SQL
+          ↓
+ GitHub pull request
+          ↓
+ Vercel preview
+          ↓
+ QA & validation
+          ↓
+ Production deployment
 ```
 
 ---
 
 ## `// 03 ─ PRODUCTION PROJECTS`
-
-<table>
-<tr>
-<td width="50%" valign="top">
 
 ### [`[ INVOIZO ]`](https://github.com/VairagPatel/Invoizo)
 
@@ -238,8 +208,7 @@ Production Deployment
 
 [![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-c0392b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VairagPatel/Invoizo)
 
-</td>
-<td width="50%" valign="top">
+---
 
 ### [`[ LUMI.AI ]`](https://github.com/VairagPatel/Lumi.AI)
 
@@ -264,10 +233,6 @@ Production Deployment
 - Nginx reverse proxy deployment
 
 [![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-c0392b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VairagPatel/Lumi.AI)
-
-</td>
-</tr>
-</table>
 
 <div align="center">
 
@@ -377,31 +342,36 @@ Production Deployment
 
 <div align="center">
 
-```
-┌────────────────────────────────────────────────────────────────────┐
-│                     COMPETITIVE PROGRAMMING                        │
-├────────────────────┬──────────────────────┬────────────────────────┤
-│  CODEFORCES        │  LEETCODE            │  CODECHEF              │
-│  RANK → 979        │  560 SOLVED          │  RANK → 1428           │
-│                    │  EASY   → 173        │                        │
-│                    │  MEDIUM → 291        │                        │
-│                    │  HARD   → 96         │                        │
-└────────────────────┴──────────────────────┴────────────────────────┘
+```text
+┌────────────────────────┐
+│ COMPETITIVE PROGRAMMING│
+├────────────────────────┤
+│ Codeforces    Rank 979 │
+│ CodeChef     Rank 1428 │
+├────────────────────────┤
+│ LeetCode    560 solved │
+│ Easy               173 │
+│ Medium             291 │
+│ Hard                96 │
+└────────────────────────┘
 ```
 
 <br/>
 
 ### `// GITHUB STATISTICS`
 
-<img src="https://github-readme-stats.vercel.app/api?username=VairagPatel&show_icons=true&theme=dark&bg_color=0a0a0a&border_color=c0392b&title_color=e74c3c&icon_color=e74c3c&text_color=e8e8e8&hide_border=false" alt="GitHub Stats" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com?user=VairagPatel&theme=dark&background=0a0a0a&border=c0392b&ring=e74c3c&fire=e74c3c&currStreakLabel=e74c3c&sideLabels=e74c3c&dates=6b6b6b&currStreakNum=e8e8e8&sideNums=e8e8e8" alt="GitHub Streak" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=VairagPatel&show_icons=true&theme=dark&bg_color=0a0a0a&border_color=c0392b&title_color=e74c3c&icon_color=e74c3c&text_color=e8e8e8&hide_border=false" alt="GitHub Stats"/>
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=VairagPatel&theme=dark&background=0a0a0a&border=c0392b&ring=e74c3c&fire=e74c3c&currStreakLabel=e74c3c&sideLabels=e74c3c&dates=6b6b6b&currStreakNum=e8e8e8&sideNums=e8e8e8" alt="GitHub Streak"/>
 
 <br/>
 <br/>
 
 ### `// MOST USED LANGUAGES`
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VairagPatel&layout=compact&theme=dark&bg_color=0a0a0a&border_color=c0392b&title_color=e74c3c&text_color=e8e8e8&langs_count=10&card_width=450" alt="Top Languages" width="65%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VairagPatel&layout=compact&theme=dark&bg_color=0a0a0a&border_color=c0392b&title_color=e74c3c&text_color=e8e8e8&langs_count=10&card_width=450" alt="Top Languages"/>
 
 <br/>
 <br/>
@@ -409,7 +379,7 @@ Production Deployment
 ### `// CONTRIBUTION ACTIVITY`
 
 <a href="https://github.com/VairagPatel?tab=overview">
-  <img src="https://ghchart.rshah.org/c0392b/VairagPatel" alt="GitHub contribution calendar" width="98%"/>
+  <img src="https://ghchart.rshah.org/c0392b/VairagPatel" alt="GitHub contribution calendar" width="100%"/>
 </a>
 
 <br/>
@@ -418,7 +388,7 @@ Production Deployment
 ### `// LEETCODE STATISTICS`
 
 <a href="https://leetcode.com/u/Vairag0310/">
-  <img src="https://leetcard.jacoblin.cool/Vairag0310?theme=dark&font=Share+Tech+Mono&ext=heatmap&border=1&border_color=c0392b" alt="LeetCode Stats" width="65%"/>
+  <img src="https://leetcard.jacoblin.cool/Vairag0310?theme=dark&font=Share+Tech+Mono&ext=heatmap&border=1&border_color=c0392b" alt="LeetCode Stats"/>
 </a>
 
 <br/>
@@ -432,14 +402,12 @@ Production Deployment
 
 ## `// 06 ─ TECHNICAL CERTIFICATIONS`
 
-```
-[ ORACLE         ]  OCI Generative AI Professional              · Oct 2025
-[ AWS            ]  Cloud Practitioner Essentials               · Apr 2025
-[ DOCKER INC.    ]  Docker Foundations Professional             · Dec 2025
-[ CODING BLOCKS  ]  Java & Data Structures and Algorithms       · Jan 2025
-[ CISCO/COURSERA ]  The Bits and Bytes of Computer Networking   · 2024
-[ IBM            ]  Journey to Cloud: Envisioning Your Solution · 2024
-```
+- **ORACLE** — OCI Generative AI Professional · Oct 2025
+- **AWS** — Cloud Practitioner Essentials · Apr 2025
+- **DOCKER INC.** — Docker Foundations Professional · Dec 2025
+- **CODING BLOCKS** — Java & Data Structures and Algorithms · Jan 2025
+- **CISCO/COURSERA** — The Bits and Bytes of Computer Networking · 2024
+- **IBM** — Journey to Cloud: Envisioning Your Solution · 2024
 
 <div align="center">
 
@@ -454,132 +422,93 @@ Production Deployment
 
 ## `// 07 ─ TECHNICAL ACHIEVEMENTS`
 
-```
-┌────────────────────────────────────────────────────────────────────┐
-│                         ACHIEVEMENTS                               │
-├────────────────────────────────────────────────────────────────────┤
-│                                                                    │
-│  ▸ GRABHACK       National Hackathon Finalist · Top 30 Teams       │
-│  ▸ LEETCODE       560 solved · 173 Easy · 291 Medium · 96 Hard     │
-│  ▸ CODEFORCES     Rank 979                                         │
-│  ▸ CODECHEF       Rank 1428                                        │
-│                                                                    │
-└────────────────────────────────────────────────────────────────────┘
+```text
+┌────────────────────────┐
+│      ACHIEVEMENTS      │
+├────────────────────────┤
+│ GrabHack finalist      │
+│ Top 30 teams in India  │
+│ LeetCode    560 solved │
+│ 173 easy · 291 medium  │
+│ 96 hard                │
+│ Codeforces    Rank 979 │
+│ CodeChef     Rank 1428 │
+└────────────────────────┘
 ```
 
 ---
 
 ## `// 08 ─ SYSTEM DESIGN PRINCIPLES`
 
-```java
-public class VairagAkbari {
+- Loose coupling and high cohesion
+- Stateless authentication with JWT and OAuth 2.0
+- Role-based access control
+- Database integrity and transactional consistency
+- Query optimization and batched lookups
+- Caching frequently accessed data
+- Asynchronous processing
+- Idempotent APIs and retry handling
+- Automated testing and regression prevention
+- Containerized deployments and CI/CD
 
-    private final String role = "Software Development Engineer";
+**Areas of interest**
 
-    private final String[] languages = {
-        "Java",
-        "TypeScript",
-        "JavaScript",
-        "SQL"
-    };
-
-    private final String[] backend = {
-        "Spring Boot",
-        "Spring Security",
-        "Spring WebFlux",
-        "REST APIs",
-        "Supabase Edge Functions"
-    };
-
-    private final String[] databases = {
-        "PostgreSQL",
-        "MySQL",
-        "MongoDB",
-        "Redis"
-    };
-
-    private final String[] engineeringPrinciples = {
-        "Loose coupling and high cohesion",
-        "Stateless authentication with JWT and OAuth 2.0",
-        "Role-based access control",
-        "Database integrity and transactional consistency",
-        "Query optimization and batched lookups",
-        "Caching frequently accessed data",
-        "Asynchronous processing",
-        "Idempotent APIs and retry handling",
-        "Automated testing and regression prevention",
-        "Containerized deployments and CI/CD"
-    };
-
-    public String currentFocus() {
-        return "Backend Engineering | Full-Stack Development | System Design";
-    }
-
-    public String[] areasOfInterest() {
-        return new String[] {
-            "Distributed Systems",
-            "Database Internals",
-            "Cloud Infrastructure",
-            "Event-Driven Architecture",
-            "AI-Powered Applications"
-        };
-    }
-}
-```
+- Distributed Systems
+- Database Internals
+- Cloud Infrastructure
+- Event-Driven Architecture
+- AI-Powered Applications
 
 ---
 
 ## `// 09 ─ CURRENT FOCUS`
 
-```yaml
-engineering:
-  backend:
-    - Java and Spring Boot
-    - Microservices architecture
-    - REST API design
-    - Authentication and authorization
+**Backend**
 
-  full_stack:
-    - Next.js and TypeScript
-    - React and Tailwind CSS
-    - Server-side application development
+- Java and Spring Boot
+- Microservices architecture
+- REST API design
+- Authentication and authorization
 
-  databases:
-    - PostgreSQL query optimization
-    - Database functions and triggers
-    - Schema migrations
-    - Transactional consistency
-    - Redis caching
+**Full stack**
 
-  infrastructure:
-    - Docker and containerization
-    - AWS and Vercel
-    - CI/CD pipelines
-    - Automated testing
+- Next.js and TypeScript
+- React and Tailwind CSS
+- Server-side application development
 
-  computer_science:
-    - Data structures and algorithms
-    - Low-level design
-    - High-level system design
-    - Distributed systems
-```
+**Databases**
+
+- PostgreSQL query optimization
+- Database functions and triggers
+- Schema migrations
+- Transactional consistency
+- Redis caching
+
+**Infrastructure**
+
+- Docker and containerization
+- AWS and Vercel
+- CI/CD pipelines
+- Automated testing
+
+**Computer science**
+
+- Data structures and algorithms
+- Low-level design
+- High-level system design
+- Distributed systems
 
 ---
 
 <div align="center">
 
-```
-// ───────────────────────────────────────────────────────────────
-//
-//                   OPEN FOR SDE OPPORTUNITIES
-//
-//      Backend Engineering · Full-Stack Development
-//      Java · Spring Boot · TypeScript · PostgreSQL
-//
-//      Bangalore, India · vairag.techwork@gmail.com
-//
-// ───────────────────────────────────────────────────────────────
-```
+### `OPEN FOR SDE OPPORTUNITIES`
+
+**Backend Engineering · Full-Stack Development**
+
+Java · Spring Boot · TypeScript · PostgreSQL
+
+Bangalore, India · [vairag.techwork@gmail.com](mailto:vairag.techwork@gmail.com)
 
 [![LinkedIn](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-c0392b?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vairagakbari)
 [![Portfolio](https://img.shields.io/badge/VIEW_PORTFOLIO-141414?style=for-the-badge&logo=googlechrome&logoColor=e74c3c)](https://vairagakbari.in/)
