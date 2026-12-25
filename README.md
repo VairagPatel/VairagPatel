@@ -1,8 +1,11 @@
 <div align="center">
 
 ```text
+
+
 █ █  ▄█▄  █  ██▄  ▄█▄  ▄██
-█ █  █▄█  █  █▄▀  █▄█  █ ▄
+█ █  █ █  █  █ █  █ █  █
+█ █  ███  █  ██▀  ███  █ █
  ▀   █ █  █  █ █  █ █  ▀██
 ```
 
@@ -163,6 +166,8 @@ I build backend services, full-stack applications and database-driven systems. M
 ### `[ ENGINEERING WORKFLOW ]`
 
 ```text
+
+
  Feature requirements
           ↓
  Database & API design
@@ -343,8 +348,10 @@ I build backend services, full-stack applications and database-driven systems. M
 <div align="center">
 
 ```text
+
+
 ┌────────────────────────┐
-│ COMPETITIVE PROGRAMMING│
+│  COMPETITIVE CODING    │
 ├────────────────────────┤
 │ Codeforces    Rank 979 │
 │ CodeChef     Rank 1428 │
@@ -423,6 +430,8 @@ I build backend services, full-stack applications and database-driven systems. M
 ## `// 07 ─ TECHNICAL ACHIEVEMENTS`
 
 ```text
+
+
 ┌────────────────────────┐
 │      ACHIEVEMENTS      │
 ├────────────────────────┤
