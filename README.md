@@ -401,7 +401,7 @@ Production Deployment
 
 ### `// MOST USED LANGUAGES`
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VairagPatel&layout=compact&theme=dark&bg_color=0a0a0a&border_color=c0392b&title_color=e74c3c&text_color=e8e8e8&langs_count=10" alt="Top Languages" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VairagPatel&layout=compact&theme=dark&bg_color=0a0a0a&border_color=c0392b&title_color=e74c3c&text_color=e8e8e8&langs_count=10&card_width=450" alt="Top Languages" width="65%"/>
 
 <br/>
 <br/>
@@ -418,7 +418,7 @@ Production Deployment
 ### `// LEETCODE STATISTICS`
 
 <a href="https://leetcode.com/u/Vairag0310/">
-  <img src="https://leetcard.jacoblin.cool/Vairag0310?theme=dark&font=Share+Tech+Mono&ext=activity&border=1&border_color=c0392b" alt="LeetCode Stats" width="65%"/>
+  <img src="https://leetcard.jacoblin.cool/Vairag0310?theme=dark&font=Share+Tech+Mono&ext=heatmap&border=1&border_color=c0392b" alt="LeetCode Stats" width="65%"/>
 </a>
 
 <br/>
