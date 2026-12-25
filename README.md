@@ -4,7 +4,7 @@
 
 
 █ █  ▄█▄  █  ██▄  ▄█▄  ▄██
-█ █  █ █  █  █ █  █ █  █
+█ █  █ █  █  █ █  █ █  █  
 █ █  ███  █  ██▀  ███  █ █
  ▀   █ █  █  █ █  █ █  ▀██
 ```
@@ -39,32 +39,37 @@ Bangalore, India
 
 I build backend services, full-stack applications and database-driven systems. My work spans API design, authentication, inventory management, order fulfilment, third-party integrations and deployment.
 
+<div align="center">
+
 ```text
-       Client
-  React · Next.js
-      TypeScript
-          ↓ HTTPS / WSS
-       API layer
-  Nginx · Spring Boot
- Next.js Server Actions
-          ↓
-   JWT · OAuth 2.0
- Spring Security · RBAC
-          ↓
-   Application logic
- Orders · Stock · QC
- Invoices · Payments
-   Shopify · AI APIs
-          ↓
-      Data layer
-   PostgreSQL · MySQL
-    MongoDB · Redis
-       Supabase
-          ↓
-   Deployment & CI/CD
- Docker · EC2 · Vercel
- GitHub Actions · Nginx
+Client
+React · Next.js
+TypeScript
+HTTPS / WSS
+↓
+API layer
+Nginx · Spring Boot
+Next.js Server Actions
+↓
+JWT · OAuth 2.0
+Spring Security · RBAC
+↓
+Application logic
+Orders · Stock · QC
+Invoices · Payments
+Shopify · AI APIs
+↓
+Data layer
+PostgreSQL · MySQL
+MongoDB · Redis
+Supabase
+↓
+Deployment & CI/CD
+Docker · EC2 · Vercel
+GitHub Actions · Nginx
 ```
+
+</div>
 
 ---
 
@@ -165,25 +170,29 @@ I build backend services, full-stack applications and database-driven systems. M
 
 ### `[ ENGINEERING WORKFLOW ]`
 
+<div align="center">
+
 ```text
 
 
- Feature requirements
-          ↓
- Database & API design
-          ↓
- Frontend · Backend · SQL
-          ↓
- Vitest · PGlite · SQL
-          ↓
- GitHub pull request
-          ↓
- Vercel preview
-          ↓
- QA & validation
-          ↓
- Production deployment
+Feature requirements
+↓
+Database & API design
+↓
+Frontend · Backend · SQL
+↓
+Vitest · PGlite · SQL
+↓
+GitHub pull request
+↓
+Vercel preview
+↓
+QA & validation
+↓
+Production deployment
 ```
+
+</div>
 
 ---
 
@@ -351,7 +360,7 @@ I build backend services, full-stack applications and database-driven systems. M
 
 
 ┌────────────────────────┐
-│  COMPETITIVE CODING    │
+│   COMPETITIVE CODING   │
 ├────────────────────────┤
 │ Codeforces    Rank 979 │
 │ CodeChef     Rank 1428 │
@@ -367,18 +376,16 @@ I build backend services, full-stack applications and database-driven systems. M
 
 ### `// GITHUB STATISTICS`
 
-<img src="https://github-readme-stats.vercel.app/api?username=VairagPatel&show_icons=true&theme=dark&bg_color=0a0a0a&border_color=c0392b&title_color=e74c3c&icon_color=e74c3c&text_color=e8e8e8&hide_border=false" alt="GitHub Stats"/>
+<img src="https://github-readme-stats.vercel.app/api?username=VairagPatel&show_icons=true&theme=dark&bg_color=0a0a0a&border_color=c0392b&title_color=e74c3c&icon_color=e74c3c&text_color=e8e8e8&hide_border=false" alt="GitHub Stats" width="500"/>
 
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=VairagPatel&theme=dark&background=0a0a0a&border=c0392b&ring=e74c3c&fire=e74c3c&currStreakLabel=e74c3c&sideLabels=e74c3c&dates=6b6b6b&currStreakNum=e8e8e8&sideNums=e8e8e8" alt="GitHub Streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com?user=VairagPatel&theme=dark&background=0a0a0a&border=c0392b&ring=e74c3c&fire=e74c3c&currStreakLabel=e74c3c&sideLabels=e74c3c&dates=6b6b6b&currStreakNum=e8e8e8&sideNums=e8e8e8" alt="GitHub Streak" width="500"/>
 
 <br/>
 <br/>
 
 ### `// MOST USED LANGUAGES`
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VairagPatel&layout=compact&theme=dark&bg_color=0a0a0a&border_color=c0392b&title_color=e74c3c&text_color=e8e8e8&langs_count=10&card_width=450" alt="Top Languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VairagPatel&layout=compact&theme=dark&bg_color=0a0a0a&border_color=c0392b&title_color=e74c3c&text_color=e8e8e8&langs_count=10&card_width=450" alt="Top Languages" width="500"/>
 
 <br/>
 <br/>
@@ -395,7 +402,7 @@ I build backend services, full-stack applications and database-driven systems. M
 ### `// LEETCODE STATISTICS`
 
 <a href="https://leetcode.com/u/Vairag0310/">
-  <img src="https://leetcard.jacoblin.cool/Vairag0310?theme=dark&font=Share+Tech+Mono&ext=heatmap&border=1&border_color=c0392b" alt="LeetCode Stats"/>
+  <img src="https://leetcard.jacoblin.cool/Vairag0310?theme=dark&font=Share+Tech+Mono&ext=heatmap&border=1&border_color=c0392b" alt="LeetCode Stats" width="500"/>
 </a>
 
 <br/>
@@ -429,6 +436,8 @@ I build backend services, full-stack applications and database-driven systems. M
 
 ## `// 07 ─ TECHNICAL ACHIEVEMENTS`
 
+<div align="center">
+
 ```text
 
 
@@ -444,6 +453,8 @@ I build backend services, full-stack applications and database-driven systems. M
 │ CodeChef     Rank 1428 │
 └────────────────────────┘
 ```
+
+</div>
 
 ---
 
