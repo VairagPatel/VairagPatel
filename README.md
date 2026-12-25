@@ -32,7 +32,7 @@
 [ LANGUAGES ]  Java · TypeScript · JavaScript · SQL
 [ FOCUS     ]  Backend Engineering · Full-Stack Development
 [ INTERESTS ]  Distributed Systems · System Design · AI Integration
-[ DSA       ]  400+ LeetCode Problems Solved
+[ DSA       ]  560 LeetCode Problems Solved
 
 // ─────────────────────────────────────────────────────────────────────
 ```
@@ -382,9 +382,10 @@ Production Deployment
 │                     COMPETITIVE PROGRAMMING                        │
 ├────────────────────┬──────────────────────┬────────────────────────┤
 │  CODEFORCES        │  LEETCODE            │  CODECHEF              │
-│  RANK → 979        │  RANK → 1504         │  RANK → 1428           │
-│                    │  400+ SOLVED         │                        │
-│                    │  94% ACCEPTANCE      │                        │
+│  RANK → 979        │  560 SOLVED          │  RANK → 1428           │
+│                    │  EASY   → 173        │                        │
+│                    │  MEDIUM → 291        │                        │
+│                    │  HARD   → 96         │                        │
 └────────────────────┴──────────────────────┴────────────────────────┘
 ```
 
@@ -407,7 +408,9 @@ Production Deployment
 
 ### `// CONTRIBUTION ACTIVITY`
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VairagPatel&bg_color=0a0a0a&color=e74c3c&line=c0392b&point=e74c3c&area=true&area_color=7b1a13&hide_border=false&border_color=1e1e1e" alt="Contribution Graph" width="98%"/>
+<a href="https://github.com/VairagPatel?tab=overview">
+  <img src="https://ghchart.rshah.org/c0392b/VairagPatel" alt="GitHub contribution calendar" width="98%"/>
+</a>
 
 <br/>
 <br/>
@@ -457,8 +460,7 @@ Production Deployment
 ├────────────────────────────────────────────────────────────────────┤
 │                                                                    │
 │  ▸ GRABHACK       National Hackathon Finalist · Top 30 Teams       │
-│  ▸ LEETCODE       400+ Problems Solved · 94% Acceptance            │
-│  ▸ LEETCODE       Rank 1504                                        │
+│  ▸ LEETCODE       560 solved · 173 Easy · 291 Medium · 96 Hard     │
 │  ▸ CODEFORCES     Rank 979                                         │
 │  ▸ CODECHEF       Rank 1428                                        │
 │                                                                    │
