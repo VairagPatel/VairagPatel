@@ -9,91 +9,201 @@
   ╚═══╝  ╚═╝  ╚═╝╚═╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝
 ```
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&pause=800&color=E74C3C&center=true&vCenter=true&width=650&lines=Java+Backend+Engineer;Spring+Boot+%7C+Microservices+%7C+AWS;Business+Development+%26+GTM;Excel+%7C+Sheets+%7C+Data-Driven+Growth;Building+Systems+%26+Closing+Deals" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&pause=800&color=E74C3C&center=true&vCenter=true&width=700&lines=Software+Development+Engineer;Java+%7C+Spring+Boot+%7C+Microservices;TypeScript+%7C+Next.js+%7C+React;PostgreSQL+%7C+Supabase+%7C+Redis;System+Design+%7C+Cloud+%7C+DevOps;Building+Production+Software" alt="Typing SVG" />
 
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-vairagakbari-c0392b?style=flat-square&logo=linkedin&logoColor=white&labelColor=0a0a0a)](https://www.linkedin.com/in/vairagakbari)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-LIVE-c0392b?style=flat-square&logo=netlify&logoColor=white&labelColor=0a0a0a)](https://vairag-akbari.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-LIVE-c0392b?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0a0a0a)](https://vairagakbari.in/)
 [![Gmail](https://img.shields.io/badge/GMAIL-vairag.techwork-c0392b?style=flat-square&logo=gmail&logoColor=white&labelColor=0a0a0a)](mailto:vairag.techwork@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-vairagpatel-c0392b?style=flat-square&logo=github&logoColor=white&labelColor=0a0a0a)](https://github.com/vairagpatel)
+[![GitHub](https://img.shields.io/badge/GITHUB-vairagpatel-c0392b?style=flat-square&logo=github&logoColor=white&labelColor=0a0a0a)](https://github.com/VairagPatel)
 
 </div>
 
 ---
 
 ```
-// SYSTEM STATUS ─────────────────────────────────────────────────────────────
-[ EDUCATION]  B.Tech CSE · VIT Bhopal · CGPA 8.43 / 10  ·  2022 – 2026
-[ LOCATION ]  Bangalore, India
-// ───────────────────────────────────────────────────────────────────────────
+// SYSTEM STATUS ───────────────────────────────────────────────────────
+
+[ NAME      ]  Vairag Akbari
+[ ROLE      ]  Software Development Engineer
+[ EDUCATION ]  B.Tech CSE · VIT Bhopal · CGPA 8.43/10 · 2022–2026
+[ LOCATION  ]  Bangalore, India
+[ LANGUAGES ]  Java · TypeScript · JavaScript · SQL
+[ FOCUS     ]  Backend Engineering · Full-Stack Development
+[ INTERESTS ]  Distributed Systems · System Design · AI Integration
+[ DSA       ]  400+ LeetCode Problems Solved
+
+// ─────────────────────────────────────────────────────────────────────
 ```
 
 ---
 
-## `// 01 ─ HOW I OPERATE`
+## `// 01 ─ ENGINEERING ARCHITECTURE`
 
-**BUILD TRACK**
-```
-CLIENT (React.js)
-      │ HTTPS / WSS
-      ▼
-┌─────────────────────┐
-│    API GATEWAY       │  ← Nginx + Spring Boot
-└─────────┬───────────┘
-          │ JWT Validation → Route
-          ▼
-┌──────────────────────────────────────────────────────┐
-│  AUTH SERVICE  │  INVOICE SERVICE  │  PAYMENT SERVICE │  AI SERVICE
-│  JWT/OAuth2.0  │  GST+PDF Engine   │  Razorpay/PayPal │  Gemini/Stability
-└──────────────────────────────────────────────────────┘
-          │ Async Processing + Caching
-          ▼
-┌─────────────────────────────────────────────┐
-│  PostgreSQL  │  MongoDB  │  Redis  │  AWS EC2 │
-└─────────────────────────────────────────────┘
-          │ CI/CD Pipeline
-          ▼
-┌──────────────────────────────────┐
-│  Docker Compose  │  GitHub Actions │
-└──────────────────────────────────┘
-```
+I build backend services, full-stack applications and database-driven systems. My work spans API design, authentication, inventory management, order fulfilment, third-party integrations and deployment.
 
-**GROW TRACK**
 ```
-LEAD SOURCE (Inbound / Outbound)
-      │
-      ▼
-┌─────────────────────┐
-│   OUTREACH ENGINE     │  ← Google Sheets + Apps Script
-└─────────┬───────────┘
-          │ Qualify → Pitch → Negotiate
-          ▼
-┌──────────────────────────────────────────────────────────────┐
-│  LEAD MGMT   │  SITE VISITS   │  DEAL CLOSURE   │ POST-CLOSE  │
-│  Twenty CRM  │  Coordination  │  2% Commission  │ Docs+Legal  │
-└──────────────────────────────────────────────────────────────┘
-          │ Data Logging + Reporting
-          ▼
-┌───────────────────────────────────────────────────────┐
-│  Excel  │  Google Sheets  │  Conversion Dashboards      │
-└───────────────────────────────────────────────────────┘
+                    ┌──────────────────────────────┐
+                    │       CLIENT LAYER           │
+                    │ React · Next.js · TypeScript │
+                    └──────────────┬───────────────┘
+                                   │
+                              HTTPS / WSS
+                                   │
+                    ┌──────────────▼───────────────┐
+                    │        API LAYER             │
+                    │   Nginx · Spring Boot        │
+                    │   Next.js Server Actions     │
+                    └──────────────┬───────────────┘
+                                   │
+                         JWT · OAuth 2.0 · RBAC
+                                   │
+        ┌──────────────────────────┼──────────────────────────┐
+        │                          │                          │
+┌───────▼────────┐       ┌─────────▼────────┐       ┌─────────▼────────┐
+│ AUTHENTICATION │       │ BUSINESS LOGIC   │       │  INTEGRATIONS    │
+│ Spring Security│       │ Orders · Stock   │       │ Shopify · AI APIs│
+│ JWT · OAuth    │       │ Invoices · QC    │       │ Payments · APIs  │
+└───────┬────────┘       └─────────┬────────┘       └─────────┬────────┘
+        │                          │                          │
+        └──────────────────────────┼──────────────────────────┘
+                                   │
+                    ┌──────────────▼───────────────┐
+                    │       DATABASE LAYER         │
+                    │ PostgreSQL · MySQL · MongoDB │
+                    │      Supabase · Redis        │
+                    └──────────────┬───────────────┘
+                                   │
+                    ┌──────────────▼───────────────┐
+                    │    INFRASTRUCTURE & CI/CD    │
+                    │ Docker · AWS EC2 · Vercel    │
+                    │ GitHub Actions · Nginx       │
+                    └──────────────────────────────┘
 ```
 
 ---
 
-## `// 02 ─ CURRENT ROLE`
+## `// 02 ─ SOFTWARE ENGINEERING EXPERIENCE`
 
-**Business Development Executive & GTM — Jumbo Homes** `[ FOUNDER'S OFFICE INTERN · JUN 2026 – ONGOING ]`
-```
-▸ Own end-to-end zone: supply-side onboarding, demand outreach, offers, negotiation, closure
-▸ Run the outreach pipeline — call/qualify leads, pitch properties, follow up to site visit → close
-▸ Contributed to a 200% increase in monthly closures
-▸ Improved lead-to-site-visit conversion from 10–15% → 50–60%
-▸ Negotiate & close deals on-ground under a 2% seller-side commission model
-▸ Primary POC between buyers, sellers, tenants & internal teams for site visits
-▸ Maintain accurate deal/prospect data in Twenty CRM across every pipeline stage
-▸ Support post-close documentation, coordinating with legal through key transfer
+### `[ ORDER MANAGEMENT SYSTEM & STORE MANAGEMENT TOOL ]`
+
+**Full-Stack Engineering · November–December 2026**
+
+![Next.js](https://img.shields.io/badge/Next.js_14-0a0a0a?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React_18-0a0a0a?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript_5-0a0a0a?style=flat-square&logo=typescript&logoColor=3178C6)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0a0a0a?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Supabase](https://img.shields.io/badge/Supabase-0a0a0a?style=flat-square&logo=supabase&logoColor=3FCF8E)
+![Vercel](https://img.shields.io/badge/Vercel-0a0a0a?style=flat-square&logo=vercel&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-0a0a0a?style=flat-square&logo=vitest&logoColor=6E9F18)
+
+<details open>
+<summary><b>01. Inventory Management & Stock Ledger</b></summary>
+
+<br/>
+
+- Built an end-to-end inventory workflow covering HQ allocation, split shipments, store receipts and stock reconciliation.
+- Implemented a PostgreSQL inventory ledger that preserves historical movements and records subsequent corrections separately.
+- Developed low-stock alerts, daily inventory checks and automated staff notifications.
+- Built mobile-responsive supply management screens for store staff.
+- Implemented SQL migrations, database functions, triggers and views.
+
+</details>
+
+<details open>
+<summary><b>02. Authentication & Role-Based Access Control</b></summary>
+
+<br/>
+
+- Implemented role-based access control across middleware, navigation, pages and server actions.
+- Developed configurable role overrides and permission management.
+- Enforced store-level access restrictions for inventory operations.
+- Implemented read-only and management-level permissions across application modules.
+
+</details>
+
+<details open>
+<summary><b>03. Order Management & Parcel Routing</b></summary>
+
+<br/>
+
+- Built parcel-level destination changes and reversal workflows before dispatch.
+- Supported orders containing multiple items with different delivery destinations.
+- Synchronized destination changes across order details, dispatch desks and pickup queues.
+- Integrated Shopify destination updates with retry handling.
+- Implemented courier cancellation, rollback handling and Porter handoff tracking.
+- Added automated WhatsApp notifications and daily staff digests.
+
+</details>
+
+<details>
+<summary><b>04. Database Optimization & Order Processing</b></summary>
+
+<br/>
+
+- Resolved empty order queues caused by large database lookups using batched queries.
+- Implemented field-aware order search with exact-match prioritization.
+- Developed order holds that pause turnaround-time calculations and prevent premature fulfilment.
+- Added dispatch-route filters and turnaround-time reporting.
+- Improved order visibility across multiple operational stations.
+
+</details>
+
+<details>
+<summary><b>05. Quality Control & Workflow Engineering</b></summary>
+
+<br/>
+
+- Developed prescription validation and lens-power calculation workflows.
+- Implemented validation against stale confirmations, refunds and invalid prescription data.
+- Integrated troubleshooting indicators across production stations.
+- Built SLA breach alerts for packing and dispatch quality control.
+- Improved order-level notes, feedback visibility and exception handling.
+
+</details>
+
+<details>
+<summary><b>06. Testing, Automation & Deployment</b></summary>
+
+<br/>
+
+- Used Vitest for application logic testing.
+- Developed SQL test packs and PGlite tests for migrations, inventory movements and database rules.
+- Implemented scheduled jobs and Supabase Edge Functions for automated notifications.
+- Integrated Resend for transactional staff emails.
+- Worked with Vercel preview and production environments.
+- Documented database migrations, deployment procedures and rollout checks.
+
+</details>
+
+---
+
+### `[ ENGINEERING WORKFLOW ]`
+
+```text
+Feature Requirements
+        │
+        ▼
+Database Schema & API Design
+        │
+        ▼
+Implementation ──────► Frontend + Backend + SQL
+        │
+        ▼
+Testing ─────────────► Vitest + PGlite + SQL Tests
+        │
+        ▼
+GitHub Pull Request
+        │
+        ▼
+Preview Deployment ──► Vercel
+        │
+        ▼
+QA & Validation
+        │
+        ▼
+Production Deployment
 ```
 
 ---
@@ -102,79 +212,68 @@ LEAD SOURCE (Inbound / Outbound)
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### `[ INVOIZO ]` · Jan–Mar 2026
+### [`[ INVOIZO ]`](https://github.com/VairagPatel/Invoizo)
+
+**Invoicing & Payment Platform**
+
+`Jan–Mar 2026`
+
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-0a0a0a?style=flat-square&logo=springboot&logoColor=6DB33F)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0a0a0a?style=flat-square&logo=postgresql&logoColor=4169E1)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0a0a0a?style=flat-square&logo=mongodb&logoColor=47A248)
 ![Docker](https://img.shields.io/badge/Docker-0a0a0a?style=flat-square&logo=docker&logoColor=2496ED)
 ![Razorpay](https://img.shields.io/badge/Razorpay-0a0a0a?style=flat-square&logo=razorpay&logoColor=02042B)
 
-```
-▸ Dual-database architecture: PostgreSQL + MongoDB
-▸ JWT + Google OAuth + RBAC via Spring Security
-▸ GST computation engine + PDF invoice generation
-▸ Razorpay webhooks + WebSocket real-time updates
-▸ CSV analytics with Apache POI
-▸ Docker + CI/CD pipeline deployment
-```
+- PostgreSQL and MongoDB architecture
+- JWT authentication and Google OAuth
+- Spring Security and RBAC
+- GST computation engine
+- PDF invoice generation
+- Razorpay payment webhooks
+- Real-time WebSocket updates
+- CSV analytics with Apache POI
+- Docker and CI/CD deployment
+
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-c0392b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VairagPatel/Invoizo)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### `[ LUMAI ]` · Oct–Dec 2025
+### [`[ LUMI.AI ]`](https://github.com/VairagPatel/Lumi.AI)
+
+**AI Generation Platform**
+
+`Oct–Dec 2025`
+
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-0a0a0a?style=flat-square&logo=springboot&logoColor=6DB33F)
 ![Redis](https://img.shields.io/badge/Redis-0a0a0a?style=flat-square&logo=redis&logoColor=DC382D)
 ![MySQL](https://img.shields.io/badge/MySQL-0a0a0a?style=flat-square&logo=mysql&logoColor=4479A1)
 ![Docker](https://img.shields.io/badge/Docker-0a0a0a?style=flat-square&logo=docker&logoColor=2496ED)
 ![Gemini](https://img.shields.io/badge/Gemini_AI-0a0a0a?style=flat-square&logo=google&logoColor=4285F4)
 
-```
-▸ 3 AI APIs: Gemini + Stability AI + Replicate
-▸ Credit-based payment system via Razorpay
-▸ Google OAuth + RBAC via Spring Security
-▸ Redis caching + async processing
-▸ Docker multi-stage build behind Nginx
-▸ Live deployed production environment
-```
+- Gemini, Stability AI and Replicate APIs
+- Credit-based payment system
+- Razorpay integration
+- Google OAuth authentication
+- Spring Security and RBAC
+- Redis caching
+- Asynchronous request processing
+- Docker multi-stage builds
+- Nginx reverse proxy deployment
 
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### `[ OPERATOR AGENT ]` · Listing Image Pipeline · 2026
-![Python](https://img.shields.io/badge/Python-0a0a0a?style=flat-square&logo=python&logoColor=3776AB)
-![LLM](https://img.shields.io/badge/LLM_Prompt_Engineering-0a0a0a?style=flat-square&logoColor=E74C3C)
-![Webhook](https://img.shields.io/badge/Webhook_%2F_API-0a0a0a?style=flat-square&logoColor=E74C3C)
-![CRM](https://img.shields.io/badge/Twenty_CRM-0a0a0a?style=flat-square&logoColor=E74C3C)
-
-```
-▸ Hybrid AI pipeline: raw photos → listing-ready images via CRM webhook
-▸ 3 human-approval gates built in — zero auto-approval by design
-▸ Prompts validated live; full pipeline architected end-to-end
-▸ Built for Jumbo Homes' Twenty CRM listing workflow
-```
-
-</td>
-<td width="50%">
-
-### `[ SELLER OUTREACH AGENT ]` · Mail Automation · 2026
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-0a0a0a?style=flat-square&logo=googlesheets&logoColor=34A853)
-![Apps Script](https://img.shields.io/badge/Google_Apps_Script-0a0a0a?style=flat-square&logo=google&logoColor=4285F4)
-![Gmail](https://img.shields.io/badge/Gmail_API-0a0a0a?style=flat-square&logo=gmail&logoColor=EA4335)
-
-```
-▸ Google Sheets + Apps Script tool auto-generating outreach Gmail drafts
-▸ Converts raw lead-data rows into ready-to-send, personalized drafts
-▸ Turned manual outreach into a repeatable, scalable workflow
-▸ Freed the supply team to focus on live seller conversations
-```
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-c0392b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VairagPatel/Lumi.AI)
 
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+[![Explore](https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-141414?style=for-the-badge&logo=github&logoColor=e74c3c)](https://github.com/VairagPatel?tab=repositories)
+
+</div>
 
 ---
 
@@ -182,9 +281,17 @@ LEAD SOURCE (Inbound / Outbound)
 
 <div align="center">
 
-**BACKEND**
+**PROGRAMMING LANGUAGES**
 
 ![Java](https://img.shields.io/badge/Java-c0392b?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-141414?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-141414?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![SQL](https://img.shields.io/badge/SQL-c0392b?style=for-the-badge&logo=postgresql&logoColor=white)
+
+<br/>
+
+**BACKEND ENGINEERING**
+
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-141414?style=for-the-badge&logo=springboot&logoColor=6DB33F)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-141414?style=for-the-badge&logo=springsecurity&logoColor=6DB33F)
 ![Spring MVC](https://img.shields.io/badge/Spring_MVC-141414?style=for-the-badge&logo=spring&logoColor=6DB33F)
@@ -193,131 +300,169 @@ LEAD SOURCE (Inbound / Outbound)
 ![JWT](https://img.shields.io/badge/JWT-c0392b?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![OAuth2](https://img.shields.io/badge/OAuth_2.0-141414?style=for-the-badge&logo=auth0&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_APIs-c0392b?style=for-the-badge&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-141414?style=for-the-badge&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-141414?style=for-the-badge&logoColor=white)
 
-**DATABASES**
+<br/>
+
+**FRONTEND ENGINEERING**
+
+![Next.js](https://img.shields.io/badge/Next.js-c0392b?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-141414?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-141414?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-141414?style=for-the-badge&logo=tailwindcss&logoColor=38B2AC)
+![HTML5](https://img.shields.io/badge/HTML5-141414?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-141414?style=for-the-badge&logo=css&logoColor=1572B6)
+
+<br/>
+
+**DATABASES & CACHING**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-141414?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![Supabase](https://img.shields.io/badge/Supabase-141414?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
 ![MySQL](https://img.shields.io/badge/MySQL-141414?style=for-the-badge&logo=mysql&logoColor=4479A1)
 ![MongoDB](https://img.shields.io/badge/MongoDB-141414?style=for-the-badge&logo=mongodb&logoColor=47A248)
 ![Redis](https://img.shields.io/badge/Redis-c0392b?style=for-the-badge&logo=redis&logoColor=white)
+
+<br/>
 
 **DEVOPS & CLOUD**
 
 ![Docker](https://img.shields.io/badge/Docker-141414?style=for-the-badge&logo=docker&logoColor=2496ED)
 ![Docker Compose](https://img.shields.io/badge/Docker_Compose-141414?style=for-the-badge&logo=docker&logoColor=2496ED)
 ![AWS EC2](https://img.shields.io/badge/AWS_EC2-c0392b?style=for-the-badge&logo=amazonec2&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-141414?style=for-the-badge&logo=vercel&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-141414?style=for-the-badge&logo=githubactions&logoColor=2088FF)
 ![Nginx](https://img.shields.io/badge/Nginx-141414?style=for-the-badge&logo=nginx&logoColor=009639)
 ![Maven](https://img.shields.io/badge/Maven-141414?style=for-the-badge&logo=apachemaven&logoColor=C71A36)
 
-**AI INTEGRATIONS**
+<br/>
 
-![Gemini](https://img.shields.io/badge/Google_Gemini-141414?style=for-the-badge&logo=google&logoColor=4285F4)
+**TESTING & DEVELOPMENT TOOLS**
+
+![Vitest](https://img.shields.io/badge/Vitest-141414?style=for-the-badge&logo=vitest&logoColor=6E9F18)
+![PGlite](https://img.shields.io/badge/PGlite-141414?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![Git](https://img.shields.io/badge/Git-c0392b?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-141414?style=for-the-badge&logo=github&logoColor=white)
+![Linear](https://img.shields.io/badge/Linear-141414?style=for-the-badge&logo=linear&logoColor=5E6AD2)
+![Claude Code](https://img.shields.io/badge/Claude_Code-141414?style=for-the-badge&logo=claude&logoColor=D97757)
+
+<br/>
+
+**AI & CLOUD INTEGRATIONS**
+
+![Gemini](https://img.shields.io/badge/Google_Gemini-141414?style=for-the-badge&logo=googlegemini&logoColor=4285F4)
 ![Stability AI](https://img.shields.io/badge/Stability_AI-141414?style=for-the-badge&logoColor=white)
-![Replicate](https://img.shields.io/badge/Replicate-141414?style=for-the-badge&logoColor=white)
+![Replicate](https://img.shields.io/badge/Replicate-141414?style=for-the-badge&logo=replicate&logoColor=white)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-141414?style=for-the-badge&logo=cloudinary&logoColor=3448C5)
 
-**FRONTEND**
+<br/>
 
-![React](https://img.shields.io/badge/React-141414?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-141414?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-141414?style=for-the-badge&logo=tailwindcss&logoColor=38B2AC)
-
-**PAYMENTS & APIs**
+**PAYMENTS & THIRD-PARTY APIs**
 
 ![Razorpay](https://img.shields.io/badge/Razorpay-c0392b?style=for-the-badge&logo=razorpay&logoColor=white)
 ![PayPal](https://img.shields.io/badge/PayPal_API-141414?style=for-the-badge&logo=paypal&logoColor=003087)
-![WebSocket](https://img.shields.io/badge/WebSocket-141414?style=for-the-badge&logoColor=white)
-
-**GTM & BUSINESS OPERATIONS**
-
-![Excel](https://img.shields.io/badge/Microsoft_Excel-c0392b?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-141414?style=for-the-badge&logo=googlesheets&logoColor=34A853)
-![Apps Script](https://img.shields.io/badge/Google_Apps_Script-141414?style=for-the-badge&logo=google&logoColor=4285F4)
-![Twenty CRM](https://img.shields.io/badge/Twenty_CRM-c0392b?style=for-the-badge&logoColor=white)
-![Google Workspace](https://img.shields.io/badge/Google_Workspace-141414?style=for-the-badge&logo=googleworkspace&logoColor=4285F4)
-![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-141414?style=for-the-badge&logo=microsoftoffice&logoColor=D83B01)
-
-**DATA & ANALYSIS**
-
-![Data Analysis](https://img.shields.io/badge/Data_Driven_Decisions-c0392b?style=for-the-badge&logoColor=white)
-![Conversion Analytics](https://img.shields.io/badge/Conversion_Analytics-141414?style=for-the-badge&logoColor=white)
-![Market Research](https://img.shields.io/badge/Market_%26_Competitive_Research-141414?style=for-the-badge&logoColor=white)
-![Pipeline Reporting](https://img.shields.io/badge/Pipeline_Reporting-c0392b?style=for-the-badge&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify_API-141414?style=for-the-badge&logo=shopify&logoColor=96BF48)
+![WhatsApp](https://img.shields.io/badge/WhatsApp_API-141414?style=for-the-badge&logo=whatsapp&logoColor=25D366)
+![Resend](https://img.shields.io/badge/Resend-141414?style=for-the-badge&logo=resend&logoColor=white)
+![Webhooks](https://img.shields.io/badge/Webhooks-c0392b?style=for-the-badge&logoColor=white)
+![Porter](https://img.shields.io/badge/Porter_API-141414?style=for-the-badge&logoColor=white)
+![Blitz](https://img.shields.io/badge/Blitz_API-141414?style=for-the-badge&logoColor=white)
 
 </div>
 
 ---
 
-## `// 05 ─ METRICS`
+## `// 05 ─ METRICS & COMPETITIVE PROGRAMMING`
 
 <div align="center">
 
 ```
-┌─────────────────────────────────────────────────────────────────────┐
-│                    COMPETITIVE PROGRAMMING                           │
-├───────────────────┬───────────────────┬─────────────────────────────┤
-│  CODEFORCES       │  LEETCODE         │  CODECHEF                   │
-│  RANK → 979       │  RANK → 1504      │  RANK → 1428                │
-│                   │  400+ SOLVED      │                              │
-│                   │  94% ACCEPTANCE   │                              │
-└───────────────────┴───────────────────┴─────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────┐
+│                     COMPETITIVE PROGRAMMING                        │
+├────────────────────┬──────────────────────┬────────────────────────┤
+│  CODEFORCES        │  LEETCODE            │  CODECHEF              │
+│  RANK → 979        │  RANK → 1504         │  RANK → 1428           │
+│                    │  400+ SOLVED         │                        │
+│                    │  94% ACCEPTANCE      │                        │
+└────────────────────┴──────────────────────┴────────────────────────┘
 ```
-
-```
-┌─────────────────────────────────────────────────────────────────────┐
-│                    BUSINESS / GTM IMPACT — JUMBO HOMES               │
-├───────────────────┬───────────────────┬─────────────────────────────┤
-│  MONTHLY CLOSURES  │  LEAD → VISIT     │  COMMISSION MODEL           │
-│  +200%             │  10–15% → 50–60%  │  2% seller-side             │
-└───────────────────┴───────────────────┴─────────────────────────────┘
-```
-
-<img src="https://github-readme-stats.vercel.app/api?username=vairagpatel&show_icons=true&theme=dark&bg_color=0a0a0a&border_color=c0392b&title_color=e74c3c&icon_color=e74c3c&text_color=e8e8e8&hide_border=false" alt="GitHub Stats" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com?user=vairagpatel&theme=dark&background=0a0a0a&border=c0392b&ring=e74c3c&fire=e74c3c&currStreakLabel=e74c3c&sideLabels=e74c3c&dates=6b6b6b&currStreakNum=e8e8e8&sideNums=e8e8e8" alt="GitHub Streak" width="49%"/>
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vairagpatel&layout=compact&theme=dark&bg_color=0a0a0a&border_color=c0392b&title_color=e74c3c&text_color=e8e8e8" alt="Top Languages" width="40%"/>
+### `// GITHUB STATISTICS`
+
+<img src="https://github-readme-stats.vercel.app/api?username=VairagPatel&show_icons=true&theme=dark&bg_color=0a0a0a&border_color=c0392b&title_color=e74c3c&icon_color=e74c3c&text_color=e8e8e8&hide_border=false" alt="GitHub Stats" width="49%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com?user=VairagPatel&theme=dark&background=0a0a0a&border=c0392b&ring=e74c3c&fire=e74c3c&currStreakLabel=e74c3c&sideLabels=e74c3c&dates=6b6b6b&currStreakNum=e8e8e8&sideNums=e8e8e8" alt="GitHub Streak" width="49%"/>
 
 <br/>
+<br/>
+
+### `// MOST USED LANGUAGES`
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VairagPatel&layout=compact&theme=dark&bg_color=0a0a0a&border_color=c0392b&title_color=e74c3c&text_color=e8e8e8&langs_count=10" alt="Top Languages" width="48%"/>
+
+<br/>
+<br/>
+
+### `// CONTRIBUTION ACTIVITY`
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=VairagPatel&bg_color=0a0a0a&color=e74c3c&line=c0392b&point=e74c3c&area=true&area_color=7b1a13&hide_border=false&border_color=1e1e1e" alt="Contribution Graph" width="98%"/>
 
 <br/>
+<br/>
 
-<img src="https://leetcard.jacoblin.cool/Vairag0310?theme=dark&font=Share+Tech+Mono&ext=activity&border=1&border_color=c0392b" alt="LeetCode Stats" width="60%"/>
+### `// LEETCODE STATISTICS`
+
+<a href="https://leetcode.com/u/Vairag0310/">
+  <img src="https://leetcard.jacoblin.cool/Vairag0310?theme=dark&font=Share+Tech+Mono&ext=activity&border=1&border_color=c0392b" alt="LeetCode Stats" width="65%"/>
+</a>
+
+<br/>
+<br/>
+
+[![LeetCode](https://img.shields.io/badge/LEETCODE-Vairag0310-c0392b?style=for-the-badge&logo=leetcode&logoColor=FFA116&labelColor=141414)](https://leetcode.com/u/Vairag0310/)
 
 </div>
 
 ---
 
-## `// 06 ─ CERTIFICATIONS`
+## `// 06 ─ TECHNICAL CERTIFICATIONS`
 
 ```
-[ ORACLE          ]  OCI Generative AI Professional              ·  Oct 2025
-[ AWS             ]  Cloud Practitioner Essentials               ·  Apr 2025
-[ DOCKER INC.     ]  Docker Foundations Professional             ·  Dec 2025
-[ CODING BLOCKS   ]  Java & Data Structures and Algorithms       ·  Jan 2025
-[ CISCO/COURSERA  ]  The Bits and Bytes of Computer Networking   ·  2024
-[ IBM             ]  Journey to Cloud: Envisioning Your Solution ·  2024
-[ AMER. NEG. INST.]  Negotiation Professional Certificate        ·  Aug 2026
+[ ORACLE         ]  OCI Generative AI Professional              · Oct 2025
+[ AWS            ]  Cloud Practitioner Essentials               · Apr 2025
+[ DOCKER INC.    ]  Docker Foundations Professional             · Dec 2025
+[ CODING BLOCKS  ]  Java & Data Structures and Algorithms       · Jan 2025
+[ CISCO/COURSERA ]  The Bits and Bytes of Computer Networking   · 2024
+[ IBM            ]  Journey to Cloud: Envisioning Your Solution · 2024
 ```
+
+<div align="center">
+
+![Oracle](https://img.shields.io/badge/Oracle-OCI_Generative_AI-c0392b?style=flat-square&logoColor=white&labelColor=0a0a0a)
+![AWS](https://img.shields.io/badge/AWS-Cloud_Practitioner_Essentials-c0392b?style=flat-square&logoColor=white&labelColor=0a0a0a)
+![Docker](https://img.shields.io/badge/Docker-Foundations_Professional-c0392b?style=flat-square&logo=docker&logoColor=white&labelColor=0a0a0a)
+![Java](https://img.shields.io/badge/Java-Data_Structures_%26_Algorithms-c0392b?style=flat-square&logo=openjdk&logoColor=white&labelColor=0a0a0a)
+
+</div>
 
 ---
 
-## `// 07 ─ ACHIEVEMENTS`
+## `// 07 ─ TECHNICAL ACHIEVEMENTS`
 
 ```
-▸ TOP 30 TEAMS IN INDIA     —  GrabHack National Hackathon Finalist
-▸ LEETCODE 400+ PROBLEMS    —  94% acceptance rate · Rank 1504
-▸ CODEFORCES RANK 979       —  Competitive programming
-▸ CODECHEF RANK 1428        —  Algorithm challenges
-▸ 200% MONTHLY CLOSURES     —  GTM execution at Jumbo Homes
-▸ 10–15% → 50–60% CONVERSION—  Lead-to-site-visit funnel, Jumbo Homes
-▸ PRESIDENT · GUJARATI CLUB — Garba Night: 5,000+ attendees, 100+ core team,
-                                2,000+ paid participants · 2× participation growth
-▸ PRESIDENT · RAMANUJAN CLUB — 5+ events · 500+ students engaged
+┌────────────────────────────────────────────────────────────────────┐
+│                         ACHIEVEMENTS                               │
+├────────────────────────────────────────────────────────────────────┤
+│                                                                    │
+│  ▸ GRABHACK       National Hackathon Finalist · Top 30 Teams       │
+│  ▸ LEETCODE       400+ Problems Solved · 94% Acceptance            │
+│  ▸ LEETCODE       Rank 1504                                        │
+│  ▸ CODEFORCES     Rank 979                                         │
+│  ▸ CODECHEF       Rank 1428                                        │
+│                                                                    │
+└────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
@@ -325,32 +470,96 @@ LEAD SOURCE (Inbound / Outbound)
 ## `// 08 ─ SYSTEM DESIGN PRINCIPLES`
 
 ```java
-@Architecture
 public class VairagAkbari {
-    private final String[] engineeringPrinciples = {
-        "Microservices — loose coupling, high cohesion",
-        "Caching strategies — Redis for hot data",
-        "JWT + OAuth 2.0 — stateless auth at scale",
-        "Docker multi-stage builds — lean production images",
-        "Async processing — WebFlux for concurrent workloads",
-        "RBAC — fine-grained access control",
-        "Rate limiting + API design — resilient interfaces",
-        "CI/CD — GitHub Actions for zero-downtime deploys"
+
+    private final String role = "Software Development Engineer";
+
+    private final String[] languages = {
+        "Java",
+        "TypeScript",
+        "JavaScript",
+        "SQL"
     };
 
-    private final String[] gtmPrinciples = {
-        "Pipeline management — qualify, pitch, negotiate, close",
-        "CRM hygiene — accurate deal/prospect data at every stage",
-        "Data-driven decisions — Excel + Sheets for conversion tracking",
-        "Workflow automation — Apps Script for repeatable outreach",
-        "Stakeholder management — buyers, sellers, tenants, legal",
-        "Process improvement — turning ad-hoc GTM into systems"
+    private final String[] backend = {
+        "Spring Boot",
+        "Spring Security",
+        "Spring WebFlux",
+        "REST APIs",
+        "Supabase Edge Functions"
+    };
+
+    private final String[] databases = {
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Redis"
+    };
+
+    private final String[] engineeringPrinciples = {
+        "Loose coupling and high cohesion",
+        "Stateless authentication with JWT and OAuth 2.0",
+        "Role-based access control",
+        "Database integrity and transactional consistency",
+        "Query optimization and batched lookups",
+        "Caching frequently accessed data",
+        "Asynchronous processing",
+        "Idempotent APIs and retry handling",
+        "Automated testing and regression prevention",
+        "Containerized deployments and CI/CD"
     };
 
     public String currentFocus() {
-        return "Java Backend · Business Development & GTM · Data-Driven Growth";
+        return "Backend Engineering | Full-Stack Development | System Design";
+    }
+
+    public String[] areasOfInterest() {
+        return new String[] {
+            "Distributed Systems",
+            "Database Internals",
+            "Cloud Infrastructure",
+            "Event-Driven Architecture",
+            "AI-Powered Applications"
+        };
     }
 }
+```
+
+---
+
+## `// 09 ─ CURRENT FOCUS`
+
+```yaml
+engineering:
+  backend:
+    - Java and Spring Boot
+    - Microservices architecture
+    - REST API design
+    - Authentication and authorization
+
+  full_stack:
+    - Next.js and TypeScript
+    - React and Tailwind CSS
+    - Server-side application development
+
+  databases:
+    - PostgreSQL query optimization
+    - Database functions and triggers
+    - Schema migrations
+    - Transactional consistency
+    - Redis caching
+
+  infrastructure:
+    - Docker and containerization
+    - AWS and Vercel
+    - CI/CD pipelines
+    - Automated testing
+
+  computer_science:
+    - Data structures and algorithms
+    - Low-level design
+    - High-level system design
+    - Distributed systems
 ```
 
 ---
@@ -358,19 +567,25 @@ public class VairagAkbari {
 <div align="center">
 
 ```
-// ─────────────────────────────────────────────────────
-//  OPEN FOR OPPORTUNITIES
-//  Java Backend · GTM/Business Ops · AI Integration · Data-Driven Growth
-//  Bangalore, India  ·  vairag.techwork@gmail.com
-// ─────────────────────────────────────────────────────
+// ───────────────────────────────────────────────────────────────
+//
+//                   OPEN FOR SDE OPPORTUNITIES
+//
+//      Backend Engineering · Full-Stack Development
+//      Java · Spring Boot · TypeScript · PostgreSQL
+//
+//      Bangalore, India · vairag.techwork@gmail.com
+//
+// ───────────────────────────────────────────────────────────────
 ```
 
 [![LinkedIn](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-c0392b?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vairagakbari)
-[![Portfolio](https://img.shields.io/badge/VIEW_PORTFOLIO-141414?style=for-the-badge&logo=netlify&logoColor=e74c3c)](https://vairag-akbari.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/VIEW_PORTFOLIO-141414?style=for-the-badge&logo=googlechrome&logoColor=e74c3c)](https://vairagakbari.in/)
 [![Email](https://img.shields.io/badge/SEND_EMAIL-141414?style=for-the-badge&logo=gmail&logoColor=e74c3c)](mailto:vairag.techwork@gmail.com)
 
 <br/>
+<br/>
 
-<sub>🕉️ कृष्णाय वासुदेवाय हरये परमात्मने · प्रणत क्लेश नाशाय गोविंदाय नमो नमः 🙏</sub>
+![Profile Views](https://komarev.com/ghpvc/?username=VairagPatel&color=c0392b&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
